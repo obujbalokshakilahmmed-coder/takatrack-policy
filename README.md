@@ -132,7 +132,7 @@
         <li><strong>Company Name:</strong> MS Tech System</li>
         <li><strong>Developer Identity:</strong> MD SHAKIL MIA</li>
         <li><strong>Official Support Email:</strong> <a href="mailto:obujbalokshakilahmmed@gmail.com">obujbalokshakilahmmed@gmail.com</a></li>
-        <li><strong>Support/Community Link:</strong> <a href="https://t.me" target="_blank">Telegram Group</a></li>
+        <li><strong>Support/Community Link:</strong> <a href="https://t.me" target="_blank">takatrack_support</a></li>
     </ul>
 
     <div class="footer">
