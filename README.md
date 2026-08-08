@@ -74,7 +74,7 @@
 
 <div class="container">
     <h1>Privacy Policy for Taka Track</h1>
-    <p><strong>Last Updated:</strong> August 02, 2026</p>
+    <p><strong>Last Updated:</strong> August 08, 2026</p>
     
     <p>MS Tech System ("we," "our," or "us") operates the <strong>Taka Track</strong> mobile application (the "App"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our App and the choices you have associated with that data.</p>
     
@@ -101,7 +101,6 @@
     <ul>
         <li><a href="https://google.com" target="_blank">Google Play Services Privacy Policy</a></li>
         <li><a href="https://google.com" target="_blank">Google Firebase (Auth &amp; Database) Privacy Policy</a></li>
-        <li><a href="https://google.com" target="_blank">Google AdMob Privacy Policy</a></li>
     </ul>
 
     <hr>
