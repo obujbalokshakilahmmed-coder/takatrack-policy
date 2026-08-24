@@ -74,7 +74,7 @@
 
 <div class="container">
     <h1>Privacy Policy for Taka Track</h1>
-    <p><strong>Last Updated:</strong> August 08, 2026</p>
+    <p><strong>Last Updated:</strong> August 24, 2026</p>
     
     <p>MS Tech System ("we," "our," or "us") operates the <strong>Taka Track</strong> mobile application (the "App"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our App and the choices you have associated with that data.</p>
     
@@ -87,8 +87,8 @@
 
     <h4>A. Personal Data</h4>
     <ul>
-        <li><strong>Google Sign-In / Authentication:</strong> To provide secure account synchronization, the App uses Google Authentication. When you log in via Google, we collect your email address, name, and profile picture to create and manage your personal account profile.</li>
-        <li><strong>Financial &amp; Transaction Data:</strong> The App allows you to manually input financial transactions, including income sources, expenses, budgets, and savings tracking. This data is securely stored and synchronized via Google Firebase.</li>
+        <li><strong>Mobile Phone Number &amp; Authentication:</strong> To provide secure account synchronization, the App uses a custom authentication system. When you create an account, we collect and store your <strong>Mobile Phone Number</strong> and password. We DO NOT collect or require Email Addresses for login or account profile creation.</li>
+        <li><strong>Financial &amp; Transaction Data:</strong> The App allows you to manually input financial transactions, including income sources, expenses, budgets, and savings tracking. This data is securely stored and synchronized via our dedicated and private database server.</li>
     </ul>
 
     <h4>B. Usage Data &amp; Device Information</h4>
@@ -100,18 +100,17 @@
     <p>The App utilizes third-party services that may collect information used to identify you. Here are the privacy policies of the third-party service providers used by the App:</p>
     <ul>
         <li><a href="https://google.com" target="_blank">Google Play Services Privacy Policy</a></li>
-        <li><a href="https://google.com" target="_blank">Google Firebase (Auth &amp; Database) Privacy Policy</a></li>
     </ul>
 
     <hr>
 
     <h3>3. Data Security</h3>
-    <p>The security of your financial and personal data is highly important to us. We store your account and income details securely using industry-standard cloud encryption via Google Firebase. However, please remember that no method of transmission over the internet, or method of electronic storage, is 100% secure, and we cannot guarantee its absolute security.</p>
+    <p>The security of your financial and personal data is highly important to us. All user passwords are securely hashed on our live server using industry-standard <strong>BCRYPT encryption</strong> before being stored in our database. Data is transmitted securely over an encrypted connection (HTTPS).</p>
 
     <hr>
 
     <h3>4. User Rights and Data Deletion</h3>
-    <p>We believe in full transparency. Users have the complete right to request the deletion of their personal and financial data. You can clear your app data directly from your device settings or contact us via our official support email to completely remove your account and stored Firebase data.</p>
+    <p>We believe in full transparency. Users have the complete right to request the deletion of their personal and financial data. You can request the permanent deletion of your account and all associated database records by filling out our official form: <a href="https://forms.gle" target="_blank">Account Deletion Request Form</a>.</p>
 
     <hr>
 
