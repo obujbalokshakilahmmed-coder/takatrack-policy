@@ -110,7 +110,7 @@
     <hr>
 
     <h3>4. User Rights and Data Deletion</h3>
-    <p>We believe in full transparency. Users have the complete right to request the deletion of their personal and financial data. You can request the permanent deletion of your account and all associated database records by filling out our official form: <a href="[https://forms.gle](https://forms.gle/KGuyyCtNde5i6cZn9)" target="_blank">Account Deletion Request Form</a>.</p>
+    <p>We believe in full transparency. Users have the complete right to request the deletion of their personal and financial data. You can request the permanent deletion of your account and all associated database records by filling out our official form: <a href="https://forms.gle/KGuyyCtNde5i6cZn9" target="_blank">Account Deletion Request Form</a>.</p>
 
     <hr>
 
